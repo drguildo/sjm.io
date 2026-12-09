@@ -3,7 +3,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{{- .Title | default .Site.Title -}}</title>
   <link rel="alternate" type="application/rss+xml" title="RSS" href="/index.xml">
-  {{ with resources.Get "main.scss" | toCSS | minify }}
+  {{ with resources.Get "main.css" | minify }}
   <style>{{ .Content | safeCSS }}</style>
   {{ end }}
 </head>

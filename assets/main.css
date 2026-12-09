@@ -9,51 +9,51 @@ body {
 h1 {
     margin-top: 0;
     font-size: clamp(28px, 6vw, 48px);
+}
 
-    small {
-        display: block;
-        font-size: clamp(14px, 2vw, 18px);
-    }
+h1 small {
+    display: block;
+    font-size: clamp(14px, 2vw, 18px);
 }
 
 .index {
     display: flex;
     flex-direction: row;
     gap: clamp(1rem, 3vw, 2rem);
+}
 
-    .article-list {
-        flex-grow: 1;
+.index .article-list {
+    flex-grow: 1;
+}
 
-        .article {
-            margin-bottom: 1rem;
-        }
+.index .article-list .article {
+    margin-bottom: 1rem;
+}
 
-        .date {
-            display: block;
-            color: #333;
-        }
-    }
+.index .article-list .date {
+    display: block;
+    color: #333;
+}
 
-    aside {
-        width: clamp(200px, 40vw, 500px);
+.index aside {
+    width: clamp(200px, 40vw, 500px);
+}
 
-        dt {
-            font-size: 0.9rem;
-        }
+.index aside dt {
+    font-size: 0.9rem;
+}
 
-        dd {
-            margin-left: 0;
+.index aside dd {
+    margin-left: 0;
+}
 
-            &:not(:last-child) {
-                margin-bottom: 0.5rem;
-            }
-        }
-    }
+.index aside dd:not(:last-child) {
+    margin-bottom: 0.5rem;
+}
 
-    @media (max-width: 640px) {
-        aside {
-            display: none;
-        }
+@media (max-width: 640px) {
+    .index aside {
+        display: none;
     }
 }
 
@@ -78,16 +78,16 @@ dl {
     display: grid;
     grid-template-columns: auto 1fr;
     grid-gap: 0.2rem 1rem;
+}
 
-    dt {
-        font-weight: bold;
-        grid-column-start: 1;
-    }
+dl dt {
+    font-weight: bold;
+    grid-column-start: 1;
+}
 
-    dd {
-        grid-column-start: 2;
-        margin: 0;
-    }
+dl dd {
+    grid-column-start: 2;
+    margin: 0;
 }
 
 pre {
