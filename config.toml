@@ -7,5 +7,5 @@ disableKinds = ["taxonomy", "term"]
 "codeberg" = '<a href="https://codeberg.org/sjm">sjm</a>'
 "letterboxd" = '<a href="https://letterboxd.com/drguildo/">drguildo</a>'
 "listenbrainz" = '<a href="https://listenbrainz.org/user/drguildo">drguildo</a>'
-"mastodon" = '<a rel="me" href="https://mstdn.io/@sjm">@sjm@mstdn.io</a>'
+"mastodon" = '<a rel="me" href="https://toot.wales/@sjm">@sjm@toot.wales</a>'
 "xmpp" = '<a href="xmpp:sjm@jabber.org">sjm@jabber.org</a>'
