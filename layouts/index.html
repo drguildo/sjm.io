@@ -6,7 +6,7 @@
     {{ range (where .Site.RegularPages "Section" "blog") }}
     <div class="article">
       <span class="date">{{ .Date.Format "January 2, 2006" }}</span>
-      <a href="{{ .Permalink }}">{{ .Title }}</a>
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
     </div>
     {{ end }}
   </section>
