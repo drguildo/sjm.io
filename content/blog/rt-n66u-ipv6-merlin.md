@@ -4,7 +4,7 @@ date = "2019-06-09T18:28:57+01:00"
 description = "Getting IPv6 working with the ASUS RT-N66U running the unofficial Merlin firmware and Aquiss/Entanet."
 +++
 
-In a [previous post]({{<ref "/blog/rt-n66u-ipv6.md">}}) I described how to get
+In a [previous post]({{<relref "/blog/rt-n66u-ipv6.md">}}) I described how to get
 IPv6 working on the ASUS RT-N66U using the stock firmware. I've since switched
 to using the unofficial [Merlin](https://asuswrt.lostrealm.ca/) firmware.
 
